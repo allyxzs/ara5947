@@ -1,0 +1,33 @@
+{
+ "n": 5947,
+ "name": "Field Climate & Seasons Chronicler",
+ "function": "Weather diary in the countryside",
+ "palette": "#ff6e6e",
+ "layout": "rail",
+ "port": 59470,
+ "defaults": [
+  42.0,
+  10.5,
+  3.0,
+  10.0
+ ],
+ "result": [
+  31.5,
+  3.15,
+  40.5,
+  25.0
+ ],
+ "inputs": [
+  "Field events to record (climate and season tasks)",
+  "Already recorded",
+  "Recorded per week",
+  "Weeks of the retrospective"
+ ],
+ "outputs": [
+  "Still to record",
+  "Needed per week",
+  "Projected recorded",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"42\" cy=\"42\" r=\"17\" fill=\"none\" stroke=\"#ff6e6e\" stroke-width=\"6\"/><path d=\"M42 12 v8 M14 42 h8 M22 22 l6 6 M62 22 l-6 6 M58 92 a18 18 0 1 1 4-35 a22 22 0 0 1 40 10 a15 15 0 0 1-6 25 Z\" fill=\"none\" stroke=\"#ff6e6e\" stroke-width=\"5\" stroke-linejoin=\"round\"/></svg>"
+}
