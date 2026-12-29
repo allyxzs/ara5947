@@ -1,0 +1,10 @@
+name: ara5947
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Field Climate & Seasons Chronicler — Weather diary in the countryside (ARA 5947, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5947:
+    main: src/main.cr
